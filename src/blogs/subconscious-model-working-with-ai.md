@@ -27,4 +27,4 @@ The below table is an attempt to visualize this subconscious system…
 
 There are definitely more use cases with varying levels of AI use, but I think this is a good start.
 
-This mental model is what’s working for me now, but I’m sure in a few years (even months), this might change. We may go back to writing all code by hand or I might no every type a line of code again… time will tell.
+This mental model is what’s working for me now, but I’m sure in a few years (even months), this might change. We may go back to writing all code by hand or I might not every type a line of code again… time will tell.
