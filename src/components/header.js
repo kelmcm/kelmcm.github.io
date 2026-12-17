@@ -19,7 +19,7 @@ function getCurrentPage() {
 
 const navItems = [
     { id: 'about', label: 'About', href: siteRoot, color: '#fae0e0', activeColor: '#f0a8a8' },
-    { id: 'blog', label: 'Blog', href: `${siteRoot}blog`, color: '#f7f8d2', activeColor: '#f8fa97' },
+    { id: 'blog', label: 'Blog', href: `${siteRoot}blog`, color: '#f7f8d2', activeColor: '#e5e697' },
     { id: 'list', label: 'Lists', href: `${siteRoot}list`, color: '#d9f3dc', activeColor: '#9ad9a2' },
     { id: 'cv', label: 'CV', href: `${siteRoot}cv`, color: '#d9ebfb', activeColor: '#9ac7f2' },
 ];
